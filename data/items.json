@@ -1,0 +1,20 @@
+[
+  {
+    "id": "WH-1001",
+    "description": "Packing tape",
+    "location": "A-01",
+    "quantity": 24
+  },
+  {
+    "id": "WH-1002",
+    "description": "Small shipping box",
+    "location": "B-03",
+    "quantity": 80
+  },
+  {
+    "id": "WH-1003",
+    "description": "Safety gloves",
+    "location": "C-02",
+    "quantity": 36
+  }
+]

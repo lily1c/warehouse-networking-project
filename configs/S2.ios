@@ -1,0 +1,51 @@
+enable
+configure terminal
+no ip domain-lookup
+hostname S2
+vlan 10
+ name SCANNERS
+vlan 20
+ name INVENTORY
+vlan 30
+ name MANAGEMENT
+exit
+interface GigabitEthernet0/1
+ description TRUNK_to_R1_G0/0
+ switchport mode trunk
+ switchport trunk native vlan 1
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+exit
+interface GigabitEthernet0/2
+ description TRUNK_to_S1_G0/1
+ switchport mode trunk
+ switchport trunk native vlan 1
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+exit
+interface FastEthernet0/24
+ description TRUNK_to_S3_G0/1
+ switchport mode trunk
+ switchport trunk native vlan 1
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+exit
+interface FastEthernet0/1
+ description ACCESS_to_WEB1
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+ no shutdown
+exit
+interface range FastEthernet0/2-23
+ description UNUSED
+ shutdown
+exit
+interface vlan 30
+ ip address 192.168.30.12 255.255.255.0
+ no shutdown
+exit
+ip default-gateway 192.168.30.1
+logging 192.168.30.20
+end
+write memory

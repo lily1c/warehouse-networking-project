@@ -1,0 +1,30 @@
+enable
+configure terminal
+no ip domain-lookup
+hostname R1
+interface GigabitEthernet0/0
+ description TRUNK_to_S2
+ no ip address
+ no shutdown
+exit
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 192.168.10.1 255.255.255.0
+exit
+interface GigabitEthernet0/0.20
+ encapsulation dot1Q 20
+ ip address 192.168.20.1 255.255.255.0
+exit
+interface GigabitEthernet0/0.30
+ encapsulation dot1Q 30
+ ip address 192.168.30.1 255.255.255.0
+exit
+interface GigabitEthernet0/1
+ shutdown
+exit
+interface GigabitEthernet0/2
+ shutdown
+exit
+logging 192.168.30.20
+end
+write memory

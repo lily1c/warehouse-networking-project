@@ -1,0 +1,86 @@
+---
+- name: Deploy or restore the warehouse inventory service in the dedicated Linux guest
+  hosts: localhost
+  connection: local
+  become: true
+  gather_facts: true
+  pre_tasks:
+    - name: Require a Linux Debian-family guest
+      ansible.builtin.assert:
+        that:
+          - ansible_facts.system == 'Linux'
+          - ansible_facts.os_family == 'Debian'
+        fail_msg: Run only inside the dedicated warehouse Ubuntu guest, not on macOS or Lab 6.
+    - name: Validate intended network inventory before changing the service
+      ansible.builtin.command:
+        argv:
+          - /usr/bin/python3
+          - "{{ playbook_dir }}/../src/validate_inventory.py"
+          - "{{ playbook_dir }}/../data/inventory.json"
+      changed_when: false
+  tasks:
+    - name: Install Nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+    - name: Create content directory
+      ansible.builtin.file:
+        path: /var/www/warehouse
+        state: directory
+        owner: root
+        group: root
+        mode: '0755'
+    - name: Restore the canonical inventory page
+      ansible.builtin.copy:
+        src: ../src/index.html
+        dest: /var/www/warehouse/index.html
+        owner: root
+        group: root
+        mode: '0644'
+        backup: true
+    - name: Install the warehouse site configuration
+      ansible.builtin.template:
+        src: warehouse.conf.j2
+        dest: /etc/nginx/sites-available/warehouse
+        owner: root
+        group: root
+        mode: '0644'
+        backup: true
+      notify: Reload validated nginx
+    - name: Enable warehouse site
+      ansible.builtin.file:
+        src: /etc/nginx/sites-available/warehouse
+        dest: /etc/nginx/sites-enabled/warehouse
+        state: link
+      notify: Reload validated nginx
+    - name: Disable the default site in this dedicated guest
+      ansible.builtin.file:
+        path: /etc/nginx/sites-enabled/default
+        state: absent
+      notify: Reload validated nginx
+    - name: Validate complete Nginx configuration
+      ansible.builtin.command: /usr/sbin/nginx -t
+      changed_when: false
+    - name: Ensure service is enabled and started
+      ansible.builtin.service:
+        name: nginx
+        enabled: true
+        state: started
+    - name: Apply any pending configuration reload
+      ansible.builtin.meta: flush_handlers
+    - name: Verify HTTP response
+      ansible.builtin.uri:
+        url: http://127.0.0.1/
+        return_content: true
+        status_code: 200
+        timeout: 2
+      register: page
+    - name: Verify canonical page content
+      ansible.builtin.assert:
+        that:
+          - page.content == lookup('ansible.builtin.file', playbook_dir + '/../src/index.html', rstrip=False)
+  handlers:
+    - name: Reload validated nginx
+      ansible.builtin.service:
+        name: nginx
+        state: reloaded
