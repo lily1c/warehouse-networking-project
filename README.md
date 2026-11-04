@@ -4,6 +4,8 @@ Author: Assol Abasova
 
 Course project repository for the warehouse network design, implementation planning, budget, and user and system documentation.
 
+The selected design uses Packet Tracer and a separate local ARM64 Linux VM. The confirmed new-purchase budget is $0. See [current status and next steps](docs/project-status.md) and the [submission workbook](outputs/networking-budget/Warehouse_Project_Budget_Assol_Abasova.xlsx).
+
 ## Project files
 
 - `docs/`: requirements, design, user guide, and system administration documentation.

@@ -9,3 +9,5 @@
 node_modules/
 __pycache__/
 .venv/
+tmp/
+scripts/node_modules
