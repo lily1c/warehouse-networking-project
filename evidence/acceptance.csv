@@ -1,11 +1,11 @@
 ID,Exercise,Status,Observed result,Evidence file
-T01,Packet Tracer connectivity and page loads,Not run,,
-T02,Three simulated faults repeated twice,Not run,,
+T01,Packet Tracer connectivity and page loads,Partial,Nov 4 recorded both scanners: five replies and three correct page loads each; VLAN/trunk review and reopen check pending,packet-tracer-baseline-2026-11-04.md
+T02,Three simulated faults repeated twice,Partial,"Nov 4 recorded one link and one HTTP fault trial for PC1; gateway fault, repetitions and both-client recovery pending",packet-tracer-faults-2026-11-04.md
 T03,Real HTTP page and restart persistence,Not run,,
 T04,Ansible idempotence and recovery,Not run,,
 T05,Kuma failure and recovery timing,Not run,,
 T06,Prometheus and Grafana changing metrics,Not run,,
-T07,Inventory validation and Git restoration,Partial,10 validator unit tests pass; Git restoration demonstration pending,
+T07,Inventory validation and Git restoration,Partial,Nov 13 rerun: 10 unit tests pass; inventory validates; Git restoration pending,verification-2026-11-13.md
 T08,Containerlab routed topology and recovery,Not run,,
 T09,Netmiko supported-target command collection,Not run,,
 T10,NetBox inventory API comparison,Not run,,

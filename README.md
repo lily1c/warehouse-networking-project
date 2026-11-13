@@ -2,36 +2,18 @@
 
 Author: Assol Abasova
 
-Course project repository for the warehouse network design, implementation planning, budget, and user and system documentation.
-
-The selected design uses Packet Tracer and a separate local ARM64 Linux VM. The confirmed new-purchase budget is $0. See [current status and next steps](docs/project-status.md) and the [submission workbook](outputs/networking-budget/Warehouse_Project_Budget_Assol_Abasova.xlsx).
-
-The confirmed implementation scope includes the [advanced exercises](advanced/README.md). The budget workbook is preliminary and needs to reflect that expanded scope.
-
-## Build and verify
-
-Start with [Packet Tracer setup](docs/packet-tracer-build.md), then [the dedicated Linux lab](docs/linux-build.md). Do not use or modify the unrelated Lab 6 VM.
-
-The intended configurations in `configs/` have not been applied to simulated devices. The Linux deployment and monitoring files have not yet run in a guest. Track observed results in `evidence/acceptance.csv`.
-
-Run the completed inventory checks from the project root:
-
-```sh
-python3 -m unittest discover -s tests -v
-python3 src/validate_inventory.py data/inventory.json
-```
+Warehouse VLAN network, Linux service lab, automation, monitoring, and operating documentation.
 
 ## Project files
 
-- `docs/`: requirements, design, user guide, and system administration documentation.
-- `budget/`: equipment and materials estimates, sources, minimum cost scenario, and a scenario with 25% additional budget.
-- `activity-log/`: cumulative records of actual project work.
-- `diagrams/`: network and system architecture diagrams.
-- `source-references/`: project proposals and design reference documents.
-- `src/`: implementation files, if applicable.
+- [Operating documentation (PDF)](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/Warehouse_Project_Documentation_Assol_Abasova.pdf>) and [source](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/warehouse-operations.md>)
+- [Current project status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>), [Packet Tracer build](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/packet-tracer-build.md>), [Linux build](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/linux-build.md>)
+- [Saved Packet Tracer topology](<https://github.com/lily1c/warehouse-networking-project/blob/main/lab/Warehouse-current.pkt>), [device inventory](<https://github.com/lily1c/warehouse-networking-project/blob/main/data/inventory.json>), [Linux lab inventory/status](<https://github.com/lily1c/warehouse-networking-project/blob/main/data/linux-inventory.json>)
+- [Recorded baseline](<https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/packet-tracer-baseline-2026-11-04.md>), [fault trials](<https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/packet-tracer-faults-2026-11-04.md>), [acceptance checklist](<https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/acceptance.csv>)
+- [Configurations](<https://github.com/lily1c/warehouse-networking-project/tree/main/configs>), [source and tests](<https://github.com/lily1c/warehouse-networking-project/tree/main/src>), [Ansible](<https://github.com/lily1c/warehouse-networking-project/blob/main/automation/deploy.yml>), [monitoring configuration](<https://github.com/lily1c/warehouse-networking-project/tree/main/monitoring>), [budget workbook](<https://github.com/lily1c/warehouse-networking-project/blob/main/outputs/networking-budget/Warehouse_Project_Budget_Assol_Abasova.xlsx>), [advanced exercises](<https://github.com/lily1c/warehouse-networking-project/blob/main/advanced/README.md>)
 
-## Submission plan
+## Status
 
-See [assignment timeline](docs/assignment-timeline.md). Budget figures and implementation status will be verified against the supplied project design documents before submission.
+Packet Tracer scanner checks and partial fault trials are documented. Ten Python validator tests pass. The warehouse Linux guest was created but first boot stalled at networking; Linux services are not installed or tested. See [project status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>).
 
-Activity log entries must reflect actual work dates and durations. Assignment dates alone do not establish time worked.
+Run checks locally: `python3 -m unittest discover -s tests -v` and `python3 src/validate_inventory.py data/inventory.json`. These validate intended inventory data, not a live network.

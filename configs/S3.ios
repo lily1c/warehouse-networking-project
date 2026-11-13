@@ -9,32 +9,32 @@ vlan 20
 vlan 30
  name MANAGEMENT
 exit
-interface GigabitEthernet0/1
- description TRUNK_to_S2_F0/24
+interface FastEthernet0/1
+ description TRUNK_to_S2_F0/3
  switchport mode trunk
  switchport trunk native vlan 1
  switchport trunk allowed vlan 10,20,30
  no shutdown
 exit
-interface FastEthernet0/1
+interface FastEthernet0/2
  description ACCESS_to_ADMIN1
  switchport mode access
  switchport access vlan 30
  spanning-tree portfast
  no shutdown
 exit
-interface FastEthernet0/2
+interface FastEthernet0/3
  description ACCESS_to_LOG1
  switchport mode access
  switchport access vlan 30
  spanning-tree portfast
  no shutdown
 exit
-interface range FastEthernet0/3-24
+interface range FastEthernet0/4-24
  description UNUSED
  shutdown
 exit
-interface range GigabitEthernet0/2
+interface range GigabitEthernet0/1-2
  description UNUSED
  shutdown
 exit

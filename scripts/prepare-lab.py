@@ -47,9 +47,9 @@ base = "enable\nconfigure terminal\nno ip domain-lookup\n"
 vlans = "vlan 10\n name SCANNERS\nvlan 20\n name INVENTORY\nvlan 30\n name MANAGEMENT\nexit\n"
 trunk = " switchport mode trunk\n switchport trunk native vlan 1\n switchport trunk allowed vlan 10,20,30\n no shutdown\nexit\n"
 plans = {
-    "S1": (11, [("GigabitEthernet0/1", "S2 G0/2")], [("FastEthernet0/1", 10, "PC1"), ("FastEthernet0/2", 10, "PC2")], ["FastEthernet0/3-24", "GigabitEthernet0/2"]),
-    "S2": (12, [("GigabitEthernet0/1", "R1 G0/0"), ("GigabitEthernet0/2", "S1 G0/1"), ("FastEthernet0/24", "S3 G0/1")], [("FastEthernet0/1", 20, "WEB1")], ["FastEthernet0/2-23"]),
-    "S3": (13, [("GigabitEthernet0/1", "S2 F0/24")], [("FastEthernet0/1", 30, "ADMIN1"), ("FastEthernet0/2", 30, "LOG1")], ["FastEthernet0/3-24", "GigabitEthernet0/2"]),
+    "S1": (11, [("FastEthernet0/1", "S2 F0/2")], [("FastEthernet0/2", 10, "PC1"), ("FastEthernet0/3", 10, "PC2")], ["FastEthernet0/4-24", "GigabitEthernet0/1-2"]),
+    "S2": (12, [("FastEthernet0/1", "R1 G0/0"), ("FastEthernet0/2", "S1 F0/1"), ("FastEthernet0/3", "S3 F0/1")], [("FastEthernet0/4", 20, "WEB1")], ["FastEthernet0/5-24", "GigabitEthernet0/1-2"]),
+    "S3": (13, [("FastEthernet0/1", "S2 F0/3")], [("FastEthernet0/2", 30, "ADMIN1"), ("FastEthernet0/3", 30, "LOG1")], ["FastEthernet0/4-24", "GigabitEthernet0/1-2"]),
 }
 for name, (host, trunks, access, unused) in plans.items():
     config = base + f"hostname {name}\n" + vlans

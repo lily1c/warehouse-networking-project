@@ -1,0 +1,51 @@
+{
+  "updated": "2026-11-13",
+  "environment": "warehouse-linux",
+  "status": "boot-blocked",
+  "vm": {
+    "name": "Warehouse Lab",
+    "architecture": "aarch64",
+    "vcpus": 2,
+    "memory_mib": 3072,
+    "virtual_disk_gib": 20,
+    "network": "UTM emulated NAT; host-loopback port forwards",
+    "guest_ip": null
+  },
+  "access": {
+    "ssh": {
+      "host": "127.0.0.1",
+      "port": 2222,
+      "user": "warehouse"
+    },
+    "inventory_url": "http://127.0.0.1:8080/"
+  },
+  "services": [
+    {
+      "name": "nginx",
+      "guest_port": 80,
+      "status": "not-installed"
+    },
+    {
+      "name": "uptime-kuma",
+      "guest_port": 3001,
+      "status": "not-installed"
+    },
+    {
+      "name": "prometheus",
+      "guest_port": 9090,
+      "status": "not-installed"
+    },
+    {
+      "name": "node-exporter",
+      "guest_port": 9100,
+      "status": "not-installed"
+    },
+    {
+      "name": "grafana",
+      "guest_port": 3000,
+      "status": "not-installed"
+    }
+  ],
+  "status_note": "VM created and started, but first boot stalled waiting for networking. SSH and all services remain unverified.",
+  "guest_ip": null
+}
