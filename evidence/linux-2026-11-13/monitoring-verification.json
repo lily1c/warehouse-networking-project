@@ -1,0 +1,126 @@
+{
+  "grafana_health": {
+    "database": "ok",
+    "version": "13.3.1",
+    "commit": "da3aa3ff574e7dbbf808c66b6daa744defed0441"
+  },
+  "dashboard": "Warehouse Linux Lab",
+  "datasources": [
+    {
+      "id": 1,
+      "uid": "warehouse-prometheus",
+      "orgId": 1,
+      "name": "Warehouse Prometheus",
+      "type": "prometheus",
+      "typeName": "Prometheus",
+      "typeLogoUrl": "public/plugins/prometheus/img/prometheus_logo.svg",
+      "access": "proxy",
+      "url": "http://127.0.0.1:9090",
+      "user": "",
+      "database": "",
+      "basicAuth": false,
+      "isDefault": true,
+      "jsonData": {},
+      "readOnly": true
+    }
+  ],
+  "samples": [
+    {
+      "observed_utc": "2026-11-14T04:13:34Z",
+      "100 * (1 - avg(rate(node_cpu_seconds_total{mode=\"idle\"}[1m])))": [
+        {
+          "metric": {},
+          "value": [
+            1794629614.936,
+            "2.7688860435339246"
+          ]
+        }
+      ],
+      "node_memory_MemAvailable_bytes": [
+        {
+          "metric": {
+            "__name__": "node_memory_MemAvailable_bytes",
+            "instance": "127.0.0.1:9100",
+            "job": "warehouse-linux"
+          },
+          "value": [
+            1794629614.948,
+            "2383810560"
+          ]
+        }
+      ],
+      "sum(node_network_receive_bytes_total{device!=\"lo\"})": [
+        {
+          "metric": {},
+          "value": [
+            1794629614.952,
+            "280448"
+          ]
+        }
+      ]
+    },
+    {
+      "observed_utc": "2026-11-14T04:13:54Z",
+      "100 * (1 - avg(rate(node_cpu_seconds_total{mode=\"idle\"}[1m])))": [
+        {
+          "metric": {},
+          "value": [
+            1794629635.01,
+            "3.2995678320718813"
+          ]
+        }
+      ],
+      "node_memory_MemAvailable_bytes": [
+        {
+          "metric": {
+            "__name__": "node_memory_MemAvailable_bytes",
+            "instance": "127.0.0.1:9100",
+            "job": "warehouse-linux"
+          },
+          "value": [
+            1794629635.025,
+            "2363101184"
+          ]
+        }
+      ],
+      "sum(node_network_receive_bytes_total{device!=\"lo\"})": [
+        {
+          "metric": {},
+          "value": [
+            1794629635.034,
+            "295640"
+          ]
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "discoveredLabels": {
+        "__address__": "127.0.0.1:9100",
+        "__always_scrape_classic_histograms__": "false",
+        "__convert_classic_histograms_to_nhcb__": "false",
+        "__metrics_path__": "/metrics",
+        "__scheme__": "http",
+        "__scrape_interval__": "15s",
+        "__scrape_native_histograms__": "false",
+        "__scrape_timeout__": "10s",
+        "job": "warehouse-linux"
+      },
+      "labels": {
+        "instance": "127.0.0.1:9100",
+        "job": "warehouse-linux"
+      },
+      "scrapePool": "warehouse-linux",
+      "scrapeUrl": "http://127.0.0.1:9100/metrics",
+      "globalUrl": "http://warehouse-lab:9100/metrics",
+      "lastError": "",
+      "lastScrape": "2026-11-14T04:13:43.781164221Z",
+      "lastScrapeDuration": 0.074554154,
+      "health": "up",
+      "scrapeInterval": "15s",
+      "scrapeTimeout": "10s"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,37 @@
+Linux warehouse-lab 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:39:52 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+NAME    MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+sr0      11:0    1  900K  1 rom  
+vda     253:0    0   20G  0 disk 
+├─vda1  253:1    0   19G  0 part /
+├─vda15 253:15   0   99M  0 part /boot/efi
+└─vda16 259:0    0  923M  0 part /boot
+               total        used        free      shared  buff/cache   available
+Mem:            2956         359         827           1        1866        2597
+Swap:              0           0           0
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1        19G  3.1G   16G  17% /
+ansible-playbook [core 2.16.3]
+  config file = None
+  configured module search path = ['/home/warehouse/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3/dist-packages/ansible
+  ansible collection location = /home/warehouse/.ansible/collections:/usr/share/ansible/collections
+  executable location = /usr/bin/ansible-playbook
+  python version = 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] (/usr/bin/python3)
+  jinja version = 3.1.2
+  libyaml = True
+nginx version: nginx/1.24.0 (Ubuntu)
+Docker version 29.9.3, build 5457199
+Docker Compose version v5.7.1

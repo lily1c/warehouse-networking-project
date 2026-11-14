@@ -1,0 +1,51 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  python3-dnspython python3-resolvelib
+Suggested packages:
+  cowsay sshpass python3-trio python3-aioquic python3-h2 python3-httpx
+  python3-httpcore
+Recommended packages:
+  ansible python3-argcomplete python3-kerberos python3-libcloud
+  python3-passlib python3-selinux python3-winrm python3-xmltodict
+  prometheus-node-exporter-collectors
+The following NEW packages will be installed:
+  ansible-core prometheus-node-exporter python3-dnspython python3-resolvelib
+0 upgraded, 4 newly installed, 0 to remove and 48 not upgraded.
+Need to get 5555 kB of archives.
+After this operation, 22.8 MB of additional disk space will be used.
+Get:1 http://ports.ubuntu.com/ubuntu-ports noble-updates/universe arm64 prometheus-node-exporter arm64 1.7.0-1ubuntu0.3 [4086 kB]
+Get:2 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 python3-resolvelib all 1.0.1-1 [25.7 kB]
+Get:3 http://ports.ubuntu.com/ubuntu-ports noble/main arm64 python3-dnspython all 2.6.1-1ubuntu1 [163 kB]
+Get:4 http://ports.ubuntu.com/ubuntu-ports noble/universe arm64 ansible-core all 2.16.3-0ubuntu2 [1280 kB]
+Fetched 5555 kB in 2s (2891 kB/s)
+Selecting previously unselected package prometheus-node-exporter.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 77748 files and directories currently installed.)
+Preparing to unpack .../prometheus-node-exporter_1.7.0-1ubuntu0.3_arm64.deb ...
+Unpacking prometheus-node-exporter (1.7.0-1ubuntu0.3) ...
+Selecting previously unselected package python3-resolvelib.
+Preparing to unpack .../python3-resolvelib_1.0.1-1_all.deb ...
+Unpacking python3-resolvelib (1.0.1-1) ...
+Selecting previously unselected package python3-dnspython.
+Preparing to unpack .../python3-dnspython_2.6.1-1ubuntu1_all.deb ...
+Unpacking python3-dnspython (2.6.1-1ubuntu1) ...
+Selecting previously unselected package ansible-core.
+Preparing to unpack .../ansible-core_2.16.3-0ubuntu2_all.deb ...
+Unpacking ansible-core (2.16.3-0ubuntu2) ...
+Setting up python3-resolvelib (1.0.1-1) ...
+Setting up prometheus-node-exporter (1.7.0-1ubuntu0.3) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/prometheus-node-exporter.service → /usr/lib/systemd/system/prometheus-node-exporter.service.
+Setting up python3-dnspython (2.6.1-1ubuntu1) ...
+Setting up ansible-core (2.16.3-0ubuntu2) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.

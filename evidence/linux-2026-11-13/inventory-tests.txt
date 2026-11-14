@@ -1,0 +1,15 @@
+test_baseline (test_inventory.InventoryTests.test_baseline) ... ok
+test_broadcast_address (test_inventory.InventoryTests.test_broadcast_address) ... ok
+test_duplicate_ip (test_inventory.InventoryTests.test_duplicate_ip) ... ok
+test_empty_inventory (test_inventory.InventoryTests.test_empty_inventory) ... ok
+test_invalid_prefix (test_inventory.InventoryTests.test_invalid_prefix) ... ok
+test_malformed_address (test_inventory.InventoryTests.test_malformed_address) ... ok
+test_missing_field (test_inventory.InventoryTests.test_missing_field) ... ok
+test_outside_gateway (test_inventory.InventoryTests.test_outside_gateway) ... ok
+test_router_has_no_gateway (test_inventory.InventoryTests.test_router_has_no_gateway) ... ok
+test_wrong_vlan_subnet (test_inventory.InventoryTests.test_wrong_vlan_subnet) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

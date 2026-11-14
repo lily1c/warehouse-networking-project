@@ -1,10 +1,10 @@
 # Dedicated warehouse Linux lab
 
-Status: authored setup files, not deployed or accepted. This lab is separate from Packet Tracer and from the unrelated Lab 6 VM.
+Status: deployed and verified November 13, 2026. See [observed results and access instructions](https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/linux-lab-2026-11-13.md). The procedure below is retained as the build reference.
 
 ## Prepare the guest
 
-Create a new UTM ARM64 Ubuntu Server guest named Warehouse Lab. Start with 2 vCPU, 3 GB RAM, a 20 GB expanding disk, and shared networking. Verify storage capacity before downloading the image or creating the disk. The last host check showed approximately 3.2 GiB available, which is insufficient for this planned installation. Free storage or an already owned suitable drive is required; no deletion is authorized by these instructions.
+Create a new UTM ARM64 Ubuntu Server guest named Warehouse Lab. Start with 2 vCPU, 3 GB RAM, a 20 GB expanding disk, and shared networking. Verify storage capacity before downloading the image or creating the disk. Host storage remains tight after cache cleanup; check available space before any further installation. The existing guest has already been expanded to a 20 GiB sparse disk. Use the SCSI interface for its cloud-init ISO; USB prevented this cloud image from applying the initial configuration.
 
 During Ubuntu setup, use a unique local account and enable SSH for administration. Do not publish guest ports to the Internet. Check that the actual guest address and host networks do not overlap with the simulated 192.168.10.0/24, 192.168.20.0/24, and 192.168.30.0/24 networks. Record `uname -m`, OS release, IP address, UTM version, RAM, disk use and software versions.
 
@@ -29,7 +29,7 @@ The checker makes ten requests, compares the complete canonical HTML, and exits 
 
 ## Monitoring
 
-Install Docker Engine inside Linux using its [official Ubuntu instructions](https://docs.docker.com/engine/install/ubuntu/). Docker Desktop on the Mac is not needed. Before pulling monitoring images, inspect the selected image manifests for Linux/ARM64 support and record exact tags and resolved digests. Put `KUMA_IMAGE`, `PROMETHEUS_IMAGE`, and `GRAFANA_IMAGE` in an untracked `monitoring/.env`. No version has yet been selected or tested for this guest.
+Install Docker Engine inside Linux using its [official Ubuntu instructions](https://docs.docker.com/engine/install/ubuntu/). Docker Desktop on the Mac is not needed. Before pulling monitoring images, inspect the selected image manifests for Linux/ARM64 support and record exact tags and resolved digests. Put `KUMA_IMAGE`, `PROMETHEUS_IMAGE`, and `GRAFANA_IMAGE` in an untracked `monitoring/.env`. Verified ARM64 digests are recorded in `monitoring/.env.example`; the deployed Kuma image is the slim variant. Copy this example to the untracked `.env` to reproduce the verified image selection.
 
 Configure the guest-native node exporter to listen only on `127.0.0.1:9100`. Inspect its installed systemd unit and package environment file before editing the arguments, since package layouts can differ. Confirm its `/metrics` endpoint works locally and that no unwanted external listener remains.
 

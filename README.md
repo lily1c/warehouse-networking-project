@@ -14,6 +14,6 @@ Warehouse VLAN network, Linux service lab, automation, monitoring, and operating
 
 ## Status
 
-Packet Tracer scanner checks and partial fault trials are documented. Ten Python validator tests pass. The warehouse Linux guest was created but first boot stalled at networking; Linux services are not installed or tested. See [project status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>).
+Packet Tracer scanner checks and partial fault trials are documented. Ten Python validator tests pass. The Linux lab is deployed and verified: inventory HTTP, Ansible idempotence/recovery, Kuma outage timing, Prometheus/Grafana metrics, and reboot persistence. See [Linux verification](https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/linux-lab-2026-11-13.md). See [project status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>).
 
 Run checks locally: `python3 -m unittest discover -s tests -v` and `python3 src/validate_inventory.py data/inventory.json`. These validate intended inventory data, not a live network.

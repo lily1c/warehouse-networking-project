@@ -1,0 +1,75 @@
+{
+  "url": "http://192.168.64.3/",
+  "results": [
+    {
+      "request": 1,
+      "status": 200,
+      "seconds": 0.266088,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 2,
+      "status": 200,
+      "seconds": 0.001709,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 3,
+      "status": 200,
+      "seconds": 0.001218,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 4,
+      "status": 200,
+      "seconds": 0.001164,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 5,
+      "status": 200,
+      "seconds": 0.001536,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 6,
+      "status": 200,
+      "seconds": 0.001741,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 7,
+      "status": 200,
+      "seconds": 0.001464,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 8,
+      "status": 200,
+      "seconds": 0.00122,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 9,
+      "status": 200,
+      "seconds": 0.001303,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 10,
+      "status": 200,
+      "seconds": 0.001229,
+      "content_matches": true,
+      "passed": true
+    }
+  ]
+}

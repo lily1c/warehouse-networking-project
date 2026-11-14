@@ -1,0 +1,56 @@
+
+PLAY [Deploy or restore the warehouse inventory service in the dedicated Linux guest] ***
+
+TASK [Gathering Facts] *********************************************************
+ok: [localhost]
+
+TASK [Require a Linux Debian-family guest] *************************************
+ok: [localhost] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+TASK [Validate intended network inventory before changing the service] *********
+ok: [localhost]
+
+TASK [Install Nginx] ***********************************************************
+changed: [localhost]
+
+TASK [Create content directory] ************************************************
+changed: [localhost]
+
+TASK [Restore the canonical inventory page] ************************************
+changed: [localhost]
+
+TASK [Install the warehouse site configuration] ********************************
+changed: [localhost]
+
+TASK [Enable warehouse site] ***************************************************
+changed: [localhost]
+
+TASK [Disable the default site in this dedicated guest] ************************
+changed: [localhost]
+
+TASK [Validate complete Nginx configuration] ***********************************
+ok: [localhost]
+
+TASK [Ensure service is enabled and started] ***********************************
+ok: [localhost]
+
+TASK [Apply any pending configuration reload] **********************************
+
+RUNNING HANDLER [Reload validated nginx] ***************************************
+changed: [localhost]
+
+TASK [Verify HTTP response] ****************************************************
+ok: [localhost]
+
+TASK [Verify canonical page content] *******************************************
+ok: [localhost] => {
+    "changed": false,
+    "msg": "All assertions passed"
+}
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=14   changed=7    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+

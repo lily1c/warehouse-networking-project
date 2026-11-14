@@ -1,15 +1,15 @@
 ID,Exercise,Status,Observed result,Evidence file
 T01,Packet Tracer connectivity and page loads,Partial,Nov 4 recorded both scanners: five replies and three correct page loads each; VLAN/trunk review and reopen check pending,packet-tracer-baseline-2026-11-04.md
 T02,Three simulated faults repeated twice,Partial,"Nov 4 recorded one link and one HTTP fault trial for PC1; gateway fault, repetitions and both-client recovery pending",packet-tracer-faults-2026-11-04.md
-T03,Real HTTP page and restart persistence,Not run,,
-T04,Ansible idempotence and recovery,Not run,,
-T05,Kuma failure and recovery timing,Not run,,
-T06,Prometheus and Grafana changing metrics,Not run,,
+T03,Real HTTP page and restart persistence,Passed,10/10 exact HTTP checks from Mac and after guest reboot,linux-lab-2026-11-13.md
+T04,Ansible idempotence and recovery,Passed,Second run changed=0; stopped service and altered content both recovered,linux-lab-2026-11-13.md
+T05,Kuma failure and recovery timing,Passed,"Kuma down 59.988s; up 54.561s; 60s interval, zero retries",linux-lab-2026-11-13.md
+T06,Prometheus and Grafana changing metrics,Passed,Healthy exporter scrape; provisioned Grafana CPU/memory/network; values changed,linux-lab-2026-11-13.md
 T07,Inventory validation and Git restoration,Partial,Nov 13 rerun: 10 unit tests pass; inventory validates; Git restoration pending,verification-2026-11-13.md
 T08,Containerlab routed topology and recovery,Not run,,
 T09,Netmiko supported-target command collection,Not run,,
 T10,NetBox inventory API comparison,Not run,,
 T11,Batfish configuration analysis,Not run,,
 T12,Manual AI diagnosis comparison,Not run,,
-ENV,Dedicated ARM64 guest and resource trial,Not run,,
-SEC,Local exposure and secret inspection,Not run,,
+ENV,Dedicated ARM64 guest and resource trial,Passed,"Dedicated ARM64 guest, actual 20GiB sparse disk, services verified after reboot; host storage tight",linux-lab-2026-11-13.md
+SEC,Local exposure and secret inspection,Passed,Monitoring/exporter loopback only; unique credentials outside Git; staged secret scan checked,linux-lab-2026-11-13.md

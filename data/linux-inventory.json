@@ -1,51 +1,60 @@
 {
   "updated": "2026-11-13",
   "environment": "warehouse-linux",
-  "status": "boot-blocked",
+  "status": "verified",
   "vm": {
     "name": "Warehouse Lab",
     "architecture": "aarch64",
     "vcpus": 2,
     "memory_mib": 3072,
     "virtual_disk_gib": 20,
-    "network": "UTM emulated NAT; host-loopback port forwards",
-    "guest_ip": null
+    "network": "UTM shared NAT; no host port forwards",
+    "guest_ip": "192.168.64.3",
+    "setup_disk_interface": "SCSI"
   },
   "access": {
     "ssh": {
-      "host": "127.0.0.1",
-      "port": 2222,
+      "host": "192.168.64.3",
+      "port": 22,
       "user": "warehouse"
     },
-    "inventory_url": "http://127.0.0.1:8080/"
+    "inventory_url": "http://192.168.64.3/"
   },
   "services": [
     {
       "name": "nginx",
       "guest_port": 80,
-      "status": "not-installed"
+      "status": "running-verified"
     },
     {
       "name": "uptime-kuma",
       "guest_port": 3001,
-      "status": "not-installed"
+      "status": "running-verified"
     },
     {
       "name": "prometheus",
       "guest_port": 9090,
-      "status": "not-installed"
+      "status": "running-verified"
     },
     {
       "name": "node-exporter",
       "guest_port": 9100,
-      "status": "not-installed"
+      "status": "running-verified"
     },
     {
       "name": "grafana",
       "guest_port": 3000,
-      "status": "not-installed"
+      "status": "running-verified"
     }
   ],
-  "status_note": "VM created and started, but first boot stalled waiting for networking. SSH and all services remain unverified.",
-  "guest_ip": null
+  "status_note": "Core service, Ansible recovery, monitoring and reboot persistence verified November 13, 2026 (America/New_York).",
+  "guest_ip": "192.168.64.3",
+  "monitoring": {
+    "interval_seconds": 60,
+    "retries": 0,
+    "down_detection_seconds": 59.988,
+    "up_detection_seconds": 54.561,
+    "dashboards": "guest loopback; SSH tunnel required",
+    "credentials": "guest ~/.config/warehouse-lab/credentials.json; excluded from Git"
+  }
 }

@@ -1,0 +1,46 @@
+[
+  {
+    "phase": "baseline",
+    "heartbeat": {
+      "observed": "2026-11-14T04:09:08.310Z",
+      "status": 1,
+      "time": "2026-11-14 04:09:08.267"
+    },
+    "observed_utc": "2026-11-14T04:09:08Z"
+  },
+  {
+    "action": "nginx stopped",
+    "observed_utc": "2026-11-14T04:09:08Z"
+  },
+  {
+    "phase": "down",
+    "heartbeat": {
+      "observed": "2026-11-14T04:10:08.345Z",
+      "status": 0,
+      "time": "2026-11-14 04:10:08.270"
+    },
+    "observed_utc": "2026-11-14T04:10:08Z"
+  },
+  {
+    "down_seconds": 59.988,
+    "observed_utc": "2026-11-14T04:10:08Z"
+  },
+  {
+    "action": "Ansible restored Nginx",
+    "observed_utc": "2026-11-14T04:10:13Z"
+  },
+  {
+    "phase": "up",
+    "heartbeat": {
+      "observed": "2026-11-14T04:11:08.329Z",
+      "status": 1,
+      "time": "2026-11-14 04:11:08.275"
+    },
+    "observed_utc": "2026-11-14T04:11:08Z"
+  },
+  {
+    "up_seconds": 54.561,
+    "passed": true,
+    "observed_utc": "2026-11-14T04:11:08Z"
+  }
+]

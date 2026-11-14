@@ -1,0 +1,10 @@
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                                                         
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=474,fd=15))                                      
+LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*    users:(("systemd-resolve",pid=474,fd=17))                                      
+LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=763,fd=3),("systemd",pid=1,fd=107))                         
+LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=7899,fd=5),("nginx",pid=7898,fd=5),("nginx",pid=7897,fd=5))
+LISTEN 0      4096       127.0.0.1:9100      0.0.0.0:*    users:(("prometheus-node",pid=4916,fd=3))                                      
+LISTEN 0      4096       127.0.0.1:9090      0.0.0.0:*    users:(("prometheus",pid=6251,fd=7))                                           
+LISTEN 0      511        127.0.0.1:3001      0.0.0.0:*    users:(("uptime-kuma",pid=6362,fd=21))                                         
+LISTEN 0      4096       127.0.0.1:3000      0.0.0.0:*    users:(("grafana",pid=6295,fd=69))                                             
+LISTEN 0      4096            [::]:22           [::]:*    users:(("sshd",pid=763,fd=4),("systemd",pid=1,fd=108))                         

@@ -1,0 +1,75 @@
+{
+  "url": "http://127.0.0.1/",
+  "results": [
+    {
+      "request": 1,
+      "status": 200,
+      "seconds": 0.014393,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 2,
+      "status": 200,
+      "seconds": 0.000183,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 3,
+      "status": 200,
+      "seconds": 0.000198,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 4,
+      "status": 200,
+      "seconds": 0.000152,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 5,
+      "status": 200,
+      "seconds": 0.000151,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 6,
+      "status": 200,
+      "seconds": 0.000183,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 7,
+      "status": 200,
+      "seconds": 0.000143,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 8,
+      "status": 200,
+      "seconds": 0.000121,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 9,
+      "status": 200,
+      "seconds": 0.000114,
+      "content_matches": true,
+      "passed": true
+    },
+    {
+      "request": 10,
+      "status": 200,
+      "seconds": 0.000137,
+      "content_matches": true,
+      "passed": true
+    }
+  ]
+}

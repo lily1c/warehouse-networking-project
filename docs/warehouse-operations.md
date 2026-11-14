@@ -10,4 +10,4 @@ Files link directly to the [GitHub repository](https://github.com/lily1c/warehou
 
 The Packet Tracer topology uses three switches and VLANs 10, 20, and 30. Recorded baseline checks show five pings and three correct inventory page loads from each scanner after address learning. One link-fault trial and one HTTP-fault trial were recorded from PC1. Repeat trials, both-client recovery, the wrong-gateway test, VLAN/trunk review, and save/reopen checks remain pending.
 
-The separate Linux guest exists but its first boot stalled waiting for network configuration. SSH and every Linux service remain unverified. Do not treat prepared scripts as deployed services. See [dated status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>).
+The separate Linux guest is deployed and verified. See [Linux acceptance evidence](https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/linux-lab-2026-11-13.md) for access, observed results, credentials location and current storage constraints. Nginx/Ansible recovery, Kuma failure timing, metrics and reboot persistence passed.

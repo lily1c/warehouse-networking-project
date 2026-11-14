@@ -1,0 +1,8 @@
+services:
+  kuma:
+    environment:
+      UPTIME_KUMA_DB_TYPE: sqlite
+  grafana:
+    volumes:
+      - ./grafana-dashboard-provider.yml:/etc/grafana/provisioning/dashboards/warehouse.yml:ro
+      - ./dashboards:/etc/grafana/dashboards:ro
