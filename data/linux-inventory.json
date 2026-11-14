@@ -1,7 +1,7 @@
 {
   "updated": "2026-11-13",
   "environment": "warehouse-linux",
-  "status": "verified",
+  "status": "verified-stopped",
   "vm": {
     "name": "Warehouse Lab",
     "architecture": "aarch64",
@@ -24,30 +24,30 @@
     {
       "name": "nginx",
       "guest_port": 80,
-      "status": "running-verified"
+      "status": "verified; stopped with VM"
     },
     {
       "name": "uptime-kuma",
       "guest_port": 3001,
-      "status": "running-verified"
+      "status": "verified; stopped with VM"
     },
     {
       "name": "prometheus",
       "guest_port": 9090,
-      "status": "running-verified"
+      "status": "verified; stopped with VM"
     },
     {
       "name": "node-exporter",
       "guest_port": 9100,
-      "status": "running-verified"
+      "status": "verified; stopped with VM"
     },
     {
       "name": "grafana",
       "guest_port": 3000,
-      "status": "running-verified"
+      "status": "verified; stopped with VM"
     }
   ],
-  "status_note": "Core service, Ansible recovery, monitoring and reboot persistence verified November 13, 2026 (America/New_York).",
+  "status_note": "Core service, Ansible recovery, monitoring and reboot persistence verified November 13, 2026 (America/New_York). VM then shut down cleanly because host free space fell to about 145 MiB; start after freeing host storage.",
   "guest_ip": "192.168.64.3",
   "monitoring": {
     "interval_seconds": 60,

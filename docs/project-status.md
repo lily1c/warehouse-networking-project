@@ -20,3 +20,5 @@ The Warehouse Lab ARM64 guest now boots with shared NAT and a SCSI cloud-init di
 3. Linux service and monitoring acceptance is complete (T03–T06); retain the evidence and monitor host free space.
 4. Complete the [confirmed advanced exercises](<https://github.com/lily1c/warehouse-networking-project/blob/main/advanced/README.md>).
 5. Update the [acceptance checklist](<https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/acceptance.csv>) only with observed results.
+
+Final runtime state: the verified VM was shut down cleanly after all tests because the Mac had only about 145 MiB free. Free several GiB on the host before restarting Warehouse Lab. This does not invalidate the recorded deployment, recovery or reboot results.
