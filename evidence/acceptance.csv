@@ -1,15 +1,15 @@
 ID,Exercise,Status,Observed result,Evidence file
-T01,Packet Tracer connectivity and page loads,Partial,Nov 4 recorded both scanners: five replies and three correct page loads each; VLAN/trunk review and reopen check pending,packet-tracer-baseline-2026-11-04.md
+T01,Packet Tracer connectivity and page loads,Partial,"Dec 5: all eight links verified; PC1/PC2 5/5 after warm-up; PC1 showed exact content. Remaining live configuration, fresh PC2 page and save/reopen checks.",../docs/Warehouse_System_Test_Results_Assol_Abasova.pdf
 T02,Three simulated faults repeated twice,Partial,"Nov 4 recorded one link and one HTTP fault trial for PC1; gateway fault, repetitions and both-client recovery pending",packet-tracer-faults-2026-11-04.md
-T03,Real HTTP page and restart persistence,Passed,10/10 exact HTTP checks from Mac and after guest reboot,linux-lab-2026-11-13.md
+T03,Real HTTP page and restart persistence,Partial,Nov 13 exact HTTP 10/10 before and after guest reboot. Separate restart batch and live regression remain.,../docs/Warehouse_System_Test_Results_Assol_Abasova.pdf
 T04,Ansible idempotence and recovery,Passed,Second run changed=0; stopped service and altered content both recovered,linux-lab-2026-11-13.md
 T05,Kuma failure and recovery timing,Passed,"Kuma down 59.988s; up 54.561s; 60s interval, zero retries",linux-lab-2026-11-13.md
 T06,Prometheus and Grafana changing metrics,Passed,Healthy exporter scrape; provisioned Grafana CPU/memory/network; values changed,linux-lab-2026-11-13.md
-T07,Inventory validation and Git restoration,Partial,Nov 13 rerun: 10 unit tests pass; inventory validates; Git restoration pending,verification-2026-11-13.md
+T07,Inventory validation and Git restoration,Passed,Dec 4: all 10 unit tests and standalone validator passed before and after isolated historical Git restoration.,../docs/Warehouse_System_Test_Results_Assol_Abasova.pdf
 T08,Containerlab routed topology and recovery,Not run,,
 T09,Netmiko supported-target command collection,Not run,,
 T10,NetBox inventory API comparison,Not run,,
 T11,Batfish configuration analysis,Not run,,
-T12,Manual AI diagnosis comparison,Not run,,
-ENV,Dedicated ARM64 guest and resource trial,Passed,"Dedicated ARM64 guest, actual 20GiB sparse disk, services verified after reboot; host storage tight",linux-lab-2026-11-13.md
+T12,Manual AI diagnosis comparison,Reviewed in report,Dec 4 assisted blind diagnosis matched HTTP Off fault; prompt and response in report for operator review.,../docs/Warehouse_System_Test_Results_Assol_Abasova.pdf
+ENV,Dedicated ARM64 guest and resource trial,Partial,Guest and reboot verified Nov 13. 15-minute resource trial pending; Dec 5 host storage blocked restart.,../docs/Warehouse_System_Test_Results_Assol_Abasova.pdf
 SEC,Local exposure and secret inspection,Passed,Monitoring/exporter loopback only; unique credentials outside Git; staged secret scan checked,linux-lab-2026-11-13.md

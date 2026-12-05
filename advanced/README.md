@@ -1,6 +1,6 @@
 # Advanced exercises in the confirmed project scope
 
-Assol confirmed on November 4 that the September requirements' full scope is intended, including these exercises. They remain implementation deliverables even though the October SRS labels them optional. No exercise is currently claimed complete.
+Assol confirmed on November 4 that the September requirements' full scope is intended, including these exercises. They remain implementation deliverables even though the October SRS labels them optional. T08–T11 have no live run evidence. The December 4 assisted T12 diagnosis comparison is recorded in the [test results PDF](../docs/Warehouse_System_Test_Results_Assol_Abasova.pdf).
 
 Run advanced profiles sequentially in the dedicated warehouse Linux environment. Do not use or modify the separate Lab 6 VM. Record exact versions, image architectures, resource allocations, commands, observed output, and recovery evidence.
 

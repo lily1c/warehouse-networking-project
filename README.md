@@ -4,6 +4,12 @@ Author: Assol Abasova
 
 Warehouse VLAN network, Linux service lab, automation, monitoring, and operating documentation.
 
+## Start on another Mac
+
+1. [Rebuild on another Mac](docs/rebuild-on-mac.md) for installation, cloning, and the Apple Silicon or Intel setup.
+2. [Run the remaining tests](docs/remaining-tests.md) for the simulator faults, Linux restart checks, and acceptance criteria.
+3. [Download the system test results PDF](docs/Warehouse_System_Test_Results_Assol_Abasova.pdf) for the recorded results through December 5, 2026.
+
 ## Project files
 
 - [Operating documentation (PDF)](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/Warehouse_Project_Documentation_Assol_Abasova.pdf>) and [source](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/warehouse-operations.md>)
@@ -14,6 +20,6 @@ Warehouse VLAN network, Linux service lab, automation, monitoring, and operating
 
 ## Status
 
-Packet Tracer scanner checks and partial fault trials are documented. Ten Python validator tests pass. The Linux lab is deployed and verified: inventory HTTP, Ansible idempotence/recovery, Kuma outage timing, Prometheus/Grafana metrics, and reboot persistence. See [Linux verification](https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/linux-lab-2026-11-13.md). See [project status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>).
+Packet Tracer scanner checks and partial fault trials are documented. Ten Python validator tests pass. The original Linux lab was verified on November 13 for inventory HTTP, Ansible idempotence/recovery, Kuma outage timing, Prometheus/Grafana metrics, and reboot persistence. See [Linux verification](https://github.com/lily1c/warehouse-networking-project/blob/main/evidence/linux-lab-2026-11-13.md). See [project status](<https://github.com/lily1c/warehouse-networking-project/blob/main/docs/project-status.md>).
 
 Run checks locally: `python3 -m unittest discover -s tests -v` and `python3 src/validate_inventory.py data/inventory.json`. These validate intended inventory data, not a live network.
